@@ -1,0 +1,101 @@
+{% extends "../../layout-app.html" %}
+
+{% block pageTitle %}
+  Learning to feed your baby
+{% endblock %}
+
+{% set hub = "Messages" %}
+{% set backLink = true %}
+{% set backLinkURL = false %}
+{% set disableBottomNav = true %}
+{% set pageHeading = "NHS Child Health" %}
+{% set pageDescription = "Received today at 1:02pm" %}
+
+{% block header %}
+  <!-- Header with logo -->
+  {{ super() }}
+{% endblock %}
+
+{% block beforeContent %}
+{% endblock %}
+
+{% block content %}
+
+  <div class="nhsuk-grid-row">
+    <div class="nhsuk-grid-column-two-thirds">
+      <!-- DYNAMIC PAGE TITLE -->
+      {{ dynamicPageTitle({
+        title: pageHeading,
+        titleSmall: true,
+        titleHiddenTextBefore: "Message from",
+        description: pageDescription,
+        descriptionMuted: true
+      })}}
+
+      <!-- Main content -->
+      <div class="nhsuk-u-margin-bottom-7">
+        <h1 class="nhsuk-heading-l">Learning to feed your baby</h1>
+        <p>Feeding your baby can feel quite overwhelming at first.</p>
+      <p>Whether you are breastfeeding, formula feeding or doing both, it takes time for you and your baby to learn together. </p>
+        <p>The best way to start is with responsive feeding. This means responding to your baby’s needs, rather than feeding them on a strict schedule..</p>
+
+                <h2 class="nhsuk-heading-s">Knowing it's time fo feed</h2>
+
+        <p>Your baby will let you know they are hungry by doing things like: </p>
+        <ul>
+          <li>wriggling and getting restless </li>
+          <li>opening their mouth or licking their lips </li>
+          <li>sucking their fists </li>
+        </ul>
+        <p>Crying is the last sign of hunger. Try to feed them before they get upset, as it will be easier to settle them. </p>
+
+        <h2 class="nhsuk-heading-s">If you are breastfeeding </h2>
+        <p>Your baby should feed at least 8 to 12 times, or more, every 24 hours during the first few weeks  </p>
+        <p><strong>It's not possible to overfeed a breastfed baby. </strong></p>
+        <p>Good positioning helps your baby get the milk they need and stops your nipples getting sore </p>
+        <h3 class="nhsuk-heading-s">To help your baby latch:</h3>
+        <output>
+          <li> Hold your baby tummy-to-tummy against you</li>
+          <li> Support their neck and shoulders so they can tilt their head back</li>
+          <li> Keep their ear, shoulder, and hip in a straight line</li>
+          <li> Start with their nose opposite your nipple so they open wide</li>
+        </ol>
+        <p>If you feel pain or are unsure about your latch: </p>
+        <ul>
+          <li>ask your midwife to watch a feed as soon as possible </li>
+          <li>watch the video <a href="https://www.youtube.com/watch?v=hKVxVfCGHqw">How do I know if my baby is properly latched?</a></li>
+        </ul>
+        <p> <a href="https://www.nhs.uk/best-start-in-life/baby/feeding-your-baby/breastfeeding/how-to-breastfeed/breastfeeding-positions/">Read more about the most popular breastfeeding positions. </a></p>
+
+
+        <h2 class="nhsuk-heading-s">If you are formula feeding</h2>
+        <p>Use first infant formula (stage 1) throughout their first year, unless a midwife, health visitor or GP advises otherwise. </p>
+        <h3 class="nhsuk-heading-s">To make up a feed safely:</h3>
+        <ol>
+          <li> Clean and sterilise bottles and teats before every feed.</li>
+          <li> Make up 1 feed at a time using freshly boiled water cooled for no more than 30 minutes (this kills any bacteria in the powder).</li>
+          <li> Pour the water into the bottle first, then add the exact number of scoops.</li>
+          <li> Cool the bottle under cold running water.</li>
+          <li> Test a few drops of milk on the inside of your wrist before feeding. It should feel warm or cool, never hot.</li>
+        </ol>
+
+        <h3 class="nhsuk-heading-s">To keep feeds safe and comfortable: 
+ </h3>
+        <ul>
+          <li>hold your baby close, supporting their head so they can breathe and swallow easily</li>
+          <li>gently brush the teat against their lips so they invite it in</li>
+          <li>let them take breaks and stop when they have had enough</li>
+        </ul>
+        <p><strong>Never force your baby to finish a bottle.</strong></p>
+
+        <h2 class="nhsuk-heading-s">Get additional help and support</h2>
+ 
+        <p>If you have any questions or worries about feeding your baby, talk to your midwife, health visitor or GP.</p>
+        <p> <a href="https://www.nct.org.uk/local-activities-meet-ups/feeding-support">Get free, confidential feeding support from the National Childbirth Trust (NCT).</a><p>
+        <p class="nhsuk-body"><a href="/topic-testing/feeding-and-weaning-set-2/getting-enough-milk" class="nhsuk-link--no-visited-state">Click here for next message.</a></p>
+      </div>
+
+    </div>
+  </div>
+
+{% endblock %}

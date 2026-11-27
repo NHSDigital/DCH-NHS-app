@@ -1,0 +1,83 @@
+{% extends "../../layout-app.html" %}
+
+{% block pageTitle %}
+  Checking your baby is getting enough milk
+{% endblock %}
+
+{% set hub = "Messages" %}
+{% set backLink = true %}
+{% set backLinkURL = false %}
+{% set disableBottomNav = true %}
+{% set pageHeading = "NHS Child Health" %}
+{% set pageDescription = "Received today at 1:02pm" %}
+
+{% block header %}
+  <!-- Header with logo -->
+  {{ super() }}
+{% endblock %}
+
+{% block beforeContent %}
+{% endblock %}
+
+{% block content %}
+
+  <div class="nhsuk-grid-row">
+    <div class="nhsuk-grid-column-two-thirds">
+      <!-- DYNAMIC PAGE TITLE -->
+      {{ dynamicPageTitle({
+        title: pageHeading,
+        titleSmall: true,
+        titleHiddenTextBefore: "Message from",
+        description: pageDescription,
+        descriptionMuted: true
+      })}}
+
+      <!-- Main content -->
+      <div class="nhsuk-u-margin-bottom-7">
+        <h1 class="nhsuk-heading-l">Checking your baby is getting enough milk</h1>
+        <p>Whatever way you feed your baby, their nappies, behaviour and steady growth are the best signs that feeding is going well. </p>
+         <h2 class="nhsuk-heading-s">If you are breastfeeding</h2>
+         <p>Your baby should feed at least 8 to 12 times, or more, every 24 hours during the first few weeks. </p>
+<p><strong>It's not possible to overfeed a breastfed baby.</strong></p>
+       <p>Once your milk comes in (around days 5 to 6), expect at least:</p>
+        <ul>
+          <li>6 heavy wet nappies every 24 hours </li>
+          <li>2 soft, runny yellow poos every 24 hours during the first few weeks (each at least the size of a £2 coin) </li>
+           </ul>
+<p>After feeding, your baby comes off the breast on their own looking relaxed and content. </p>
+
+        <h2 class="nhsuk-heading-s">If you are formula feeding</h2>
+        <p>Newborn stomachs are small, so the amount your baby drinks will vary from feed to feed. Follow their cues and let them stop when they have had enough.</p>
+        <p><strong>Never force your baby to finish a bottle.</strong></p>
+        <p>After the first few days, your baby should have around:  </p>
+        <ul>
+          <li>6 heavy wet nappies every 24 hours (with clear or pale yellow wee) </li>
+          <li>at least 1 soft, pale yellow or yellowish-brown poo every 24 hours </li>
+        </ul>
+        <h2 class="nhsuk-heading-s">If you are combining breastfeeding and formula feeding (mixed feeding)</h2>
+        <p>Across breast and formula feeds combined, your baby should:</p>
+        <ul>
+          <li>have at least 6 heavy wet nappies every 24 hours </li>
+          <li>have regular soft poos (which will sit somewhere between breastfed and formula-fed poos in colour and texture) </li>
+          <li>wake naturally for feeds </li>
+        </ul>
+        <p><strong>Formula keeps a baby's tummy fuller for longer, which can reduce how often they want to breastfeed. </strong></p>
+      
+
+        <h2 class="nhsuk-heading-s">When to get help</h2>
+ 
+        <p>Your midwife or health visitor will weigh your baby at birth and in the first week (then at 8, 12 and 16 weeks). </p>
+        <p>Contact your midwife, health visitor or GP if your baby:</p>
+        <ul>
+          <li>is unusually sleepy, is difficult to wake for feeds or consistently falls asleep after just a few minutes of feeding </li>
+          <li>has fewer wet or dirty nappies than expected </li>
+          <li>seems unsettled after most feeds </li>
+          <li>has yellow skin or eyes, also known as <a href="https://www.nhs.uk/conditions/jaundice-in-babies/">jaundice</a> </li>
+        </ul>
+        <p class="nhsuk-body"><a href="/topic-testing/feeding-and-weaning-set-2/test-weaning-2" class="nhsuk-link--no-visited-state">Click here for next message.</a></p>
+      </div>
+
+    </div>
+  </div>
+
+{% endblock %}
